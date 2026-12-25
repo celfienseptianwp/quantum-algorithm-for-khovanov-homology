@@ -2,7 +2,7 @@ from qiskit.quantum_info import DensityMatrix, partial_trace
 import matplotlib.pyplot as plt
 import matplotlib as mpl
 import numpy as np
-from data.link import l2a1
+from data.knot import k3_1
 from src.helper import QuantumSimulation, trace
 
 mpl.rcParams['font.family'] = 'Times New Roman'
@@ -10,7 +10,7 @@ mpl.rcParams['font.family'] = 'Times New Roman'
 # ===================
 # 1. Load the Matrix
 # ===================
-Delta = l2a1()
+Delta = k3_1()
 
 print(Delta)
 print(f"The shape of matrices: {Delta.shape}")
